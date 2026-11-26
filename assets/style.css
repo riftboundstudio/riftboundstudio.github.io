@@ -132,6 +132,29 @@ img { max-width: 100%; height: auto; display: block; }
 	background: linear-gradient(180deg, #ffe07a 0%, var(--gold) 45%, var(--gold-2) 100%);
 	box-shadow: 0 4px 0 #b86a00, 0 10px 24px rgba(0, 0, 0, 0.35);
 }
+.store-btns {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 12px;
+	margin-top: 24px;
+}
+.store-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 9px;
+	padding: 11px 22px;
+	border-radius: 999px;
+	font-weight: 1000;
+	text-decoration: none;
+	color: #2a1600;
+	background: linear-gradient(180deg, #ffe07a 0%, var(--gold) 45%, var(--gold-2) 100%);
+	box-shadow: 0 4px 0 #b86a00, 0 10px 24px rgba(0, 0, 0, 0.35);
+	transition: transform 0.12s ease, filter 0.12s ease;
+}
+.store-btn:hover { color: #2a1600; filter: brightness(1.06); transform: translateY(-1px); }
+.store-btn:active { transform: translateY(2px); }
+.store-btn svg { width: 18px; height: 18px; flex: 0 0 auto; fill: currentColor; }
 
 /* ---------- bolumler ---------- */
 section { padding: 48px 0; }
